@@ -2,4 +2,4 @@ Welcome to the LearnWebhookTest wiki!
 
 Es un texto de prueba.
 
-Edición 1. Testing Webhook
+Edición 2. Testing Webhook
